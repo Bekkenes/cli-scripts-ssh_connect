@@ -28,3 +28,4 @@ source ~/.bashrc
 ```bash
 echo "alias goto='~/ssh_connect.sh'" >> ~/.zshrc
 source ~/.zshrc
+```
